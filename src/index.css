@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", ui-serif, Georgia, serif;
+  
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-light: #2A2A2A;
+  --color-gold: #CBA557;
+  --color-gold-hover: #B5914A;
+  --color-ivory: #F5F7F8;
+}
+
+body {
+  @apply font-sans bg-ivory text-charcoal antialiased selection:bg-gold/30;
+}
